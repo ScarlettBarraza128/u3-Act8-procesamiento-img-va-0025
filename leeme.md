@@ -1,25 +1,31 @@
-# Emily Barraza NC = 0025
+## Emily Barraza NC = 0025
 
 ## Imagen original
 ![alt text](image.png)
 
-## Canal verde aislado
+## Canales BRG
 ![alt text](image-1.png)
 
-## Escala grises
+## Escala grises 
 ![alt text](image-2.png)
 
-## Detencion de rostro
+## Detenccion de rostro 
 ![alt text](image-3.png)
 
-## Imagen enderezada
+## Deteccion de rostro y ojos 
 ![alt text](image-4.png)
 
-## Recorte guardado
+## Original vs. enderezada 1.9 grados
 ![alt text](image-5.png)
 
-## Redimensionada
+## Area de padding
 ![alt text](image-6.png)
 
-## Normalizada visualmente
+## Recorte
 ![alt text](image-7.png)
+
+## Interpolaciones
+![alt text](image-8.png)
+
+## Original vs. normalizada
+![alt text](image-9.png)
